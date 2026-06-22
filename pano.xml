@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour appversion="7.1.8" apprev="20986" start="node1" hassounds="0">
+  <panorama id="node1">
+    <input levelbiashidpi="1.000" levelingpitch="0" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" width="1667" leveltilesize="510" levelbias="0.400" height="1667" levelingroll="0" overlap="1">
+      <level preload="0" width="1667" height="1667" predecode="0"/>
+      <level preload="0" width="833" height="833" predecode="0"/>
+      <level preload="1" width="416" height="416" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="1" pannorth="-181">
+      <start pan="-14.22" fov="120.66" projection="4" tilt="-10.79"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" fov="140" tilt="90" scaletofit="1" fovfisheye="360" fovstereographic="330"/>
+    </view>
+    <userdata description="" source="" comment="" copyright="" datetime="22/06/2026 12:36" altitude="832.74" tags="Portaria" customnodeid="" author="" nodeid="node1" title="Portaria" longitude="-43.405343" heading="-181" latitude="-21.779893" info=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label backgroundcolor="0xffffff" enabled="1" border="1" width="180" borderradius="1" background="1" backgroundalpha="1" borderalpha="1" height="20" textcolor="0x000000" bordercolor="0x000000" wordwrap="1" textalpha="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1"/>
+      <hotspot distance="34.3543" description="" pan="-31.55" url="{node2}" id="Point01" target="139.2/-17.0/117.0" tilt="3.36" title="Casa 2" skinid="ht_node"/>
+      <hotspot distance="59.5609" description="" pan="-38.83" url="{node3}" id="Point02" target="-10.9/-2.6/126.6" tilt="4.84" title="Casa 4" skinid="ht_node"/>
+      <hotspot distance="65.5253" description="" pan="-45.87" url="{node4}" id="Point03" target="-7.6/2.9/126.6" tilt="5.92" title="Casa 5" skinid="ht_node"/>
+      <hotspot distance="90.6801" description="" pan="-53.27" url="{node5}" id="Point04" target="-22.9/3.1/117.0" tilt="7.62" title="Casa 7" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomout="0" zoomfov="40" type="crossdissolve" zoomoutpause="1" blendcolor="0x000000" zoomafterinfov="140" delay="none" blendtime="1" zoomspeed="2" zoomafteroutfov="40" softedge="0" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" contextfullscreen="1" zoomcentercursor="1" lockedmouse="0" contextvr="1" rubberband="0" contextprojections="0" hideabout="0" invertwheel="0" speedwheel="1" lockedwheel="0" sensitivity="8" invertcontrol="1" simulatemass="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input levelbiashidpi="1.000" levelingpitch="0" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" width="1662" leveltilesize="510" levelbias="0.400" height="1662" levelingroll="0" overlap="1">
+      <level preload="0" width="1662" height="1662" predecode="0"/>
+      <level preload="0" width="831" height="831" predecode="0"/>
+      <level preload="1" width="415" height="415" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="1" pannorth="125">
+      <start pan="140.24" fov="117.02" projection="4" tilt="-17.69"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" fov="140" tilt="90" scaletofit="1" fovfisheye="360" fovstereographic="330"/>
+    </view>
+    <userdata description="" source="" comment="" copyright="" datetime="22/06/2026 12:25" altitude="835.54" tags="Casa01" customnodeid="" author="" nodeid="node2" title="Casa 2" longitude="-43.40561577" heading="125" latitude="-21.78006990" info=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label backgroundcolor="0xffffff" enabled="1" border="1" width="180" borderradius="1" background="1" backgroundalpha="1" borderalpha="1" height="20" textcolor="0x000000" bordercolor="0x000000" wordwrap="1" textalpha="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1"/>
+      <hotspot distance="34.3543" description="" pan="-292.21" url="{node1}" id="Point01" target="-10.6/-13.9/130.5" tilt="-9.69" title="Portaria" skinid="ht_portaria"/>
+      <hotspot distance="25.5167" description="" pan="208.82" url="{node3}" id="Point02" target="-23.9/-6.8/126.6" tilt="-2.58" title="Casa 4" skinid="ht_node"/>
+      <hotspot distance="31.5352" description="" pan="213.52" url="{node4}" id="Point03" target="-13.0/-2.2/126.6" tilt="-0.62" title="Casa 5" skinid="ht_node"/>
+      <hotspot distance="56.6807" description="" pan="215.66" url="{node5}" id="Point04" target="-16.5/-2.9/117.0" tilt="1.96" title="Casa 7" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomout="0" zoomfov="40" type="crossdissolve" zoomoutpause="1" blendcolor="0x000000" zoomafterinfov="140" delay="none" blendtime="1" zoomspeed="2" zoomafteroutfov="40" softedge="0" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" contextfullscreen="1" zoomcentercursor="1" lockedmouse="0" contextvr="1" rubberband="0" contextprojections="0" hideabout="0" invertwheel="0" speedwheel="1" lockedwheel="0" sensitivity="8" invertcontrol="1" simulatemass="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input levelbiashidpi="1.000" levelingpitch="0" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" width="1656" leveltilesize="510" levelbias="0.400" height="1656" levelingroll="0" overlap="1">
+      <level preload="0" width="1656" height="1656" predecode="0"/>
+      <level preload="0" width="828" height="828" predecode="0"/>
+      <level preload="1" width="414" height="414" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="1" pannorth="-24">
+      <start pan="-20.19" fov="126.58" projection="4" tilt="-4.7"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" fov="140" tilt="90" scaletofit="1" fovfisheye="360" fovstereographic="330"/>
+    </view>
+    <userdata description="" source="" comment="" copyright="" datetime="22/06/2026 12:27" altitude="835.74" tags="Casa02" customnodeid="" author="" nodeid="node3" title="Casa 4" longitude="-43.40584302" heading="-24" latitude="-21.78016005" info=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label backgroundcolor="0xffffff" enabled="1" border="1" width="180" borderradius="1" background="1" backgroundalpha="1" borderalpha="1" height="20" textcolor="0x000000" bordercolor="0x000000" wordwrap="1" textalpha="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1"/>
+      <hotspot distance="59.5609" description="" pan="-98.07" url="{node1}" id="Point01" target="-13.4/-9.0/120.7" tilt="-6.35" title="Portaria" skinid="ht_portaria"/>
+      <hotspot distance="25.5167" description="" pan="-88.97" url="{node2}" id="Point02" target="143.0/-21.3/117.0" tilt="-7.47" title="Casa 2" skinid="ht_node"/>
+      <hotspot distance="6.02001" description="" pan="28.82" url="{node4}" id="Point03" target="-9.6/-0.5/126.6" tilt="-0.19" title="Casa 5" skinid="ht_node"/>
+      <hotspot distance="31.177" description="" pan="51.36" url="{node5}" id="Point04" target="-17.9/-3.5/117.0" tilt="4.27" title="Casa 7" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomout="0" zoomfov="40" type="crossdissolve" zoomoutpause="1" blendcolor="0x000000" zoomafterinfov="140" delay="none" blendtime="1" zoomspeed="2" zoomafteroutfov="40" softedge="0" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" contextfullscreen="1" zoomcentercursor="1" lockedmouse="0" contextvr="1" rubberband="0" contextprojections="0" hideabout="0" invertwheel="0" speedwheel="1" lockedwheel="0" sensitivity="8" invertcontrol="1" simulatemass="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input levelbiashidpi="1.000" levelingpitch="0" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" width="1660" leveltilesize="510" levelbias="0.400" height="1660" levelingroll="0" overlap="1">
+      <level preload="0" width="1660" height="1660" predecode="0"/>
+      <level preload="0" width="830" height="830" predecode="0"/>
+      <level preload="1" width="415" height="415" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="1" pannorth="0">
+      <start pan="-15.62" fov="126.58" projection="4" tilt="-2.29"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" fov="140" tilt="90" scaletofit="1" fovfisheye="360" fovstereographic="330"/>
+    </view>
+    <userdata description="" source="" comment="" copyright="" datetime="2026:06:22 12:28:32" tags="Casa03" customnodeid="" author="" nodeid="node4" title="Casa 5" longitude="-43.40589718" heading="0" latitude="-21.78018009" info=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label backgroundcolor="0xffffff" enabled="1" border="1" width="180" borderradius="1" background="1" backgroundalpha="1" borderalpha="1" height="20" textcolor="0x000000" bordercolor="0x000000" wordwrap="1" textalpha="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1"/>
+      <hotspot distance="6.02001" description="" pan="-70.91" url="{node3}" id="Point01" target="-16.8/-13.7/126.6" tilt="-6.87" title="Casa 4" skinid="ht_node"/>
+      <hotspot distance="65.5253" description="" pan="-96.88" url="{node1}" id="Point02" target="-12.8/-1.5/120.7" tilt="-6.07" title="Portaria" skinid="ht_portaria"/>
+      <hotspot distance="31.5352" description="" pan="-93.27" url="{node2}" id="Point03" target="139.2/-15.0/117.0" tilt="-5.64" title="Casa 2" skinid="ht_node"/>
+      <hotspot distance="25.174" description="" pan="46.18" url="{node5}" id="Point04" target="-17.5/0.2/117.0" tilt="3.3" title="Casa 7" skinid="ht_node"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomout="0" zoomfov="40" type="crossdissolve" zoomoutpause="1" blendcolor="0x000000" zoomafterinfov="140" delay="none" blendtime="1" zoomspeed="2" zoomafteroutfov="40" softedge="0" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" contextfullscreen="1" zoomcentercursor="1" lockedmouse="0" contextvr="1" rubberband="0" contextprojections="0" hideabout="0" invertwheel="0" speedwheel="1" lockedwheel="0" sensitivity="8" invertcontrol="1" simulatemass="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input levelbiashidpi="1.000" levelingpitch="0" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" width="1659" leveltilesize="510" levelbias="0.400" height="1659" levelingroll="0" overlap="1">
+      <level preload="0" width="1659" height="1659" predecode="0"/>
+      <level preload="0" width="829" height="829" predecode="0"/>
+      <level preload="1" width="414" height="414" predecode="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="1" pannorth="-44">
+      <start pan="-16.03" fov="117.02" projection="4" tilt="-1.06"/>
+      <flyin pan="0" fov="170" projection="9" tilt="-90"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max pan="360" fov="140" tilt="90" scaletofit="1" fovfisheye="360" fovstereographic="330"/>
+    </view>
+    <userdata description="" source="" comment="" copyright="" datetime="2026:06:22 12:29:41" tags="Casa04" customnodeid="" author="" nodeid="node5" title="Casa 7" longitude="-43.40611532" heading="-44" latitude="-21.78028119" info=""/>
+    <hotspots width="180" smoothmovement="0" height="20" wordwrap="1">
+      <label backgroundcolor="0xffffff" enabled="1" border="1" width="180" borderradius="1" background="1" backgroundalpha="1" borderalpha="1" height="20" textcolor="0x000000" bordercolor="0x000000" wordwrap="1" textalpha="1"/>
+      <polystyle mode="0" backgroundcolor="0x0000ff" borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" handcursor="1"/>
+      <hotspot distance="25.174" description="" pan="-94.62" url="{node4}" id="Point01" target="-20.2/-7.2/126.6" tilt="-4.01" title="Casa 5" skinid="ht_node"/>
+      <hotspot distance="31.177" description="" pan="-99.01" url="{node3}" id="Point02" target="-19.3/-0.9/126.6" tilt="-3.64" title="Casa 4" skinid="ht_node"/>
+      <hotspot distance="56.6807" description="" pan="-102.76" url="{node2}" id="Point03" target="138.1/-12.6/117.0" tilt="-2.91" title="Casa 2" skinid="ht_node"/>
+      <hotspot distance="90.6801" description="" pan="-104.76" url="{node1}" id="Point04" target="-18.2/-13.9/120.7" tilt="-4.58" title="Portaria" skinid="ht_portaria"/>
+    </hotspots>
+    <media/>
+    <transition zoomin="0" zoomout="0" zoomfov="40" type="crossdissolve" zoomoutpause="1" blendcolor="0x000000" zoomafterinfov="140" delay="none" blendtime="1" zoomspeed="2" zoomafteroutfov="40" softedge="0" enabled="1"/>
+    <animation useinautorotation="0" animsequence="Animation01" clipsrandom="0" syncanimationwithvideo="0"/>
+    <control dblclickfullscreen="0" contextfullscreen="1" zoomcentercursor="1" lockedmouse="0" contextvr="1" rubberband="0" contextprojections="0" hideabout="0" invertwheel="0" speedwheel="1" lockedwheel="0" sensitivity="8" invertcontrol="1" simulatemass="1" lockedkeyboardzoom="0" lockedkeyboard="0"/>
+  </panorama>
+  <masternode>
+    <userdata description="" tags="" comment="" copyright="" author="" title=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
